@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 579 152">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 485 152">
   <title>Xythos</title>
   <defs>
     <!-- the Iris theme's colours; crisp lines, no glow (owner, 2026-11-20: it looked fuzzy) -->
@@ -20,9 +20,9 @@
   </g>
   <g transform="translate(121.09 -71.64) scale(1.1969)">
     <g fill="none" stroke="#f4f6fb" stroke-width="4.2">
-      <path d="M30 85L78 145M78 85L30 145"/><path d="M90 85L113 115L136 85M113 115V145"/>
-      <path d="M146 87.1H190M168 87.1V145"/><path d="M200.6 85V145M247.4 85V145M202 115H246"/>
-      <circle cx="288" cy="115" r="27.9"/><path d="M357.47 92.33A14 12.276 0 1 0 346 111.652A17 15.624 0 1 1 332.07 136.24"/>
+      <path d="M30 85L78 145M78 85L30 145"/><path d="M90 106L107.5 145M125 106L98.5 165"/>
+      <path d="M143 90V145M133 106H155"/><path d="M167 85V145M167 123A15 15 0 0 1 197 123V145"/>
+      <circle cx="228" cy="125.5" r="19.5"/><path d="M279.65 110.76A11.9 7.98 0 1 0 269.9 123.32A14.45 10.16 0 1 1 258.06 139.31"/>
     </g>
   </g>
 </svg>
